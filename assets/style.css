@@ -1,0 +1,844 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+
+:root {
+    --maincolor: #109212;
+    --border: .1rem solid rgba(56, 55, 54, 0.1);
+    --box-shadow: 0 .5rem 1rem #87ef7b;
+    --shadow: .3rem .3rem .6rem #bce2b6;
+    --radius: .5rem;
+    --text: #292929; /* Noklusējuma teksta krāsa */
+    --lightText: #fefefe; /* Gaišā teksta krāsa */
+    --bg: #aaff95eb;
+    --bg2: #cbfac0dd;
+    --hover: #1c6d1de6;
+    --bg-modal: rgba(255, 255, 255, 0.87);
+    --bgg: #fefefe;
+    --bg1:#88bb91;
+}
+
+
+*{
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 500;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    outline: none;
+    border: none;
+    transition: all 1s ease-out;
+}
+section{
+    padding: 3rem 0;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--bgg);
+    /* background-image: url(../Images/bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed; */
+    color: var(--text); /* Teksta krāsa */
+}
+
+html{
+    scroll-behavior: smooth;
+    scroll-padding-top: 7rem;
+}
+
+.main-container{
+    margin: 0 9%;
+    padding: 0;
+}
+
+p{
+    font-size: 1.3rem;
+    color: var(--text);
+    padding: 1rem 0;
+    line-height: 1.5;
+}
+
+h1{
+    font-size: 2.5rem;
+    font-weight: 700;
+    padding: 1rem 0;
+    color: var(--hover);
+}
+h2{
+    font-size: 1.8rem;
+    color: var(--text);
+    font-weight: bolder;
+}
+
+span{
+    font-style: italic;
+    color: var(--maincolor);
+    font-weight: 800;
+}
+.btn{
+    font-size: 1.3rem;
+    border-radius: .5rem;
+    background: var(--maincolor);
+    color: #fefefe;
+    padding: .6rem 1.3rem;
+}
+
+.btn:hover{
+    cursor: pointer;
+    background: var(--bg);
+    color: var(--text);
+}
+.current{
+    background: var(--hover);
+    color: var(--lightText);
+}
+.light{
+    background: var(--bg2);
+    color: var(--text);
+    /* width: 100%; */
+}
+.light:hover{
+    background: var(--bg);
+}
+
+.divider{
+    height: 3px;
+    background-image: radial-gradient(rgba(14, 51, 15, 0.45), #043c0f00);
+    width: 20%;
+    margin: 1.5rem 0;
+}
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 2;
+    background: var(--lightText);
+    box-shadow: var(--box-shadow);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 3%;
+    transition: top 0.3s;
+    overflow: hidden;
+}
+
+.navbar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+}
+
+nav a, nav button {
+    font-size: 1.3rem;
+    color: var(--text);
+    padding: 1.7rem 1rem;
+    text-align: center;
+    margin: 0;
+    background: none;
+}
+
+nav a:hover, nav button:hover {
+    background-color: var(--hover);
+    font-weight: bold;
+    color: var(--lightText);
+}
+
+header img {
+    width: 9%;
+    object-fit: cover;
+}
+
+.navigacija {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+}
+nav .btn{
+    padding: .5rem .7rem;
+    margin-left: .5rem;
+}
+nav p{
+    color: var(--maincolor);
+}
+nav p:hover{
+    font-weight: bolder;
+}
+
+#sakums{
+    padding-top: 8rem;
+    background-image: url(../Images/bg4.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#sakums .text .big{
+    font-size: 2.2rem;
+}
+#sakums h1{
+    padding-bottom: 0;
+}
+#sakums .main-container{
+    margin: 11rem 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+#sakums .divider{
+    width: 100%;
+}
+#sakums .text{
+    background-color: var(--bg-modal);
+    border-radius: 1rem;
+    padding: .8rem 1.5rem;
+}
+#sakums .btn{
+    font-size: 1.5rem;
+}
+#sakums p{
+    font-size: 1.5rem;
+    color: #292929;
+}
+#sakums .text i{
+    color: var(--maincolor);
+    font-size: 1.5rem;
+}
+#atlidziba .block, #parmums .block{
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+}
+
+#atlidziba p, #parmums p{
+    padding: .7rem 0;
+}
+
+#atlidziba .images{
+    flex: 1 1 15rem;
+}
+#atlidziba .images img, #parmums .images img{
+    width: 100%;
+}
+#atlidziba .text{
+    flex: 1 1 25rem;
+}
+#atlidziba .textInfo{
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
+#atlidziba .textInfo i{
+    font-size: 2rem;
+}
+
+#special{
+    font-weight: bolder;
+}
+.right{
+    margin-right: 1rem;
+}
+#atlidziba button, #sakums button{
+    margin: 1rem 0;
+}
+
+#parmums{
+    background-color: var(--bg2);
+    padding: 0;
+    margin-top: 10rem;
+}
+#parmums .images{
+    flex: 1 1 15rem;
+}
+#parmums .text{
+    flex: 1 1 25rem;
+}
+#atlidziba i, #parmums i{
+    color: var(--maincolor);
+}
+#parmums h1{
+    padding: 0;
+}
+#parmums p{
+    color: #292929;
+}
+.box-container{
+        display: grid;
+        /*grid-template-columns: 33% 33% 33%;
+        grid-template-columns: auto auto auto;
+        grid-template-columns: repeat(3, 1fr);*/
+        grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+        gap: 1.5rem;
+}
+#polises{
+    margin: 3rem 0 0 0;
+}
+#polises h1{
+    text-align: center;
+    color: var(--maincolor);
+    margin-bottom: 1rem;
+}
+
+#polises .box{
+    text-align: center;
+    border: var(--border);
+    box-shadow: var(--shadow);
+    border-radius: var(--radius);
+    padding: 0;
+    position: relative; 
+    overflow: hidden;   
+}
+#polises .box .content{
+    padding: 1rem;
+}
+#polises .image{
+    width: 100%;
+    position: relative;
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+}
+#polises .image .info {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    background: rgba(0, 0, 0, 0); 
+}
+
+#polises .image .info.visible {
+    opacity: 1;
+    background: rgba(0, 0, 0, 0.8); 
+}
+
+#polises .image p {
+    padding: 1.5rem;
+    font-size: 1.3rem;
+    text-align: center;
+    color: var(--lightText);
+}
+#polises .image h2{
+    color: var(--bg);
+}
+
+#polises .box .image img{
+    aspect-ratio: 1/1;
+        width: 100%;
+        object-fit: cover;
+}
+ #polises .box .image img:hover{
+    transform: scale(1.05);
+} 
+
+#polises button{
+    margin-top: 1rem;
+}
+
+#polises i {
+    font-size: 1.5rem;
+    padding: .4rem .5rem;
+    background: var(--bg);
+    border-radius: 50%;
+    margin: .5rem 1rem;
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+#polises i:hover {
+    color: var(--maincolor);
+    cursor: pointer;
+}
+
+footer{
+    background: var(--bg2);
+    text-align: center;
+    color: #292929;
+    padding: 2.5rem 9%;
+}
+footer .container{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+footer .box{
+    flex: 1 1 20;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+}
+footer i{
+    color: var(--hover);
+    font-size: 1.3rem;
+}
+footer .divider{
+    width: 100%;
+    margin: 2.5rem 0
+}
+footer a{
+    color: #292929;
+    cursor: pointer;
+    padding: 0;
+    font-size: 1.3rem;
+}
+footer p{
+    padding: 0;
+    color: #292929;
+}
+footer a:hover{
+    color: var(--maincolor);
+}
+footer img{
+    max-width: 15rem;
+}
+footer h2{
+    color: #292929;
+}
+
+
+
+/*MODĀLIE LOGI*/
+.modal{
+    position: fixed;
+    background: rgba(0,0,0,70%);
+    top: 0;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    z-index: 1;
+    display: none;
+    justify-content: center;
+    align-items: center;
+ }
+ 
+ .modal.modal-active{
+     display: flex;
+ }
+ 
+ .modal-box{
+    background: var(--bg2);
+    max-width: 50rem;
+    box-shadow: var(--box-shadow);
+    padding: 1.5rem 3rem;
+    color: #292929;
+    margin: 1rem;
+    border-radius: .5rem;
+    position: relative;
+ }
+ 
+ .modal .close-modal{
+     position: absolute;
+     top: .5rem;
+     right: .5rem;
+     background: var(--maincolor);
+     padding: .3rem .5rem;
+     color: var(--bg);
+     font-size: .7rem;
+     border-radius: .5rem;
+     cursor: pointer;
+ }
+ 
+ .modal .close-modal:hover{
+     background-color: var(--bg);
+     color: var(--text);
+ }
+
+ .modal .btn{
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+}
+.modal form{
+    margin-top: 1rem;
+}
+.modal input, .modal textarea, .modal select{
+    width: 100%;
+    border-radius: .5rem;
+    padding: .7rem;
+    background: var(--lightText);
+    box-shadow: var(--shadow);
+    color: var(--text);
+    margin: .4rem 0;
+    font-size: 1rem;
+    resize: none;
+}
+.modal input:focus, .modal textarea:focus, .modal select:focus{
+    background: var(--bg1);
+}
+
+.modal h2{
+    text-align: center;
+    color: #292929;
+}
+.modal button{
+    margin-top: 1rem;
+    cursor: pointer;
+}
+
+.modal h3{
+    font-size: 1.5rem;
+    font-weight: bolder;
+    font-style: italic;
+    padding: 1.2rem 0 .7rem 0;
+    color: var(--hover);
+}
+.modal p{
+    padding: .15rem 10%;
+    text-align: left;
+    color: #292929;
+}
+
+.notif{
+    font-size: 1.3rem;
+    text-align: center;
+    margin-top: 1rem;
+}
+
+.notif p{
+    background: var(--bg2);
+    border-radius: .5rem;
+    padding: 1rem 0;
+    margin-top: 1rem;
+}
+
+.noPadding{
+    padding: 0;
+    margin: 0;
+}
+
+.modal #polises-info{
+    text-align: center;
+}
+.modal #polises-info p{
+    padding: 0 5%;
+}
+
+.modal label{
+    font-size: 1.1rem;
+    font-weight: bolder;
+}
+
+#pieteikuma-informacija, #polises-informacija, #atlidzibas-informacija{
+    margin-top: 1.5rem;
+    display: flex;
+    color: var(--text);
+    justify-content: space-between;
+}
+#pieteikuma-informacija p, #polises-informacija p, #atlidzibas-informacija p{
+    padding: 0;
+    font-size: 1rem;
+}
+#pieteikumaForma .box{
+    display: flex;
+    gap: 1.5rem;
+}
+.notif{
+    font-size: 1.2rem;
+    text-align: center;
+    margin: 1rem 0;
+}
+
+.notif p{
+    background: var(--text);
+    border-radius: .5rem;
+    padding: 1rem;
+    margin-top: 1rem;
+}
+
+
+/* ADMIN */
+.kopejainfo{
+    margin: 2rem 12%;
+    background: #d4e3da;
+    padding: 1rem;
+    border-radius: .5rem;
+    text-align: center;
+}
+.info-panel{
+    display: flex;
+    justify-content: space-around;
+}
+
+.formElements{
+    display: grid;
+    grid-template-columns: 20% 80%;
+    align-items: center;
+    max-width: 45rem;
+}
+#modal-admin .formElements{
+    width: 45rem;
+}
+
+
+.kopejainfo .box{
+    text-align: left;
+    background: var(--bg2);
+    padding: 1.35rem;
+    color: var(--text);
+    border-radius: .5rem;
+    display: flex;
+    gap: .7rem;
+    align-items: center;
+}
+#modal-admin .modal-box{
+    max-width: 50rem;
+}
+
+
+.kopejainfo .box i{
+    color: var(--hover);
+    padding: 1rem;
+    background: var(--bg);
+    border-radius: 50%;
+    font-size: 1.8rem;
+}
+.kopejainfo h2{
+    font-style: italic;
+}
+.kopejainfo .divider{
+    margin:0;
+}
+
+.admin-top{
+    display: flex;
+    justify-content: space-between;
+    margin: 2rem 12%;
+}
+.admin-top h2 i{
+    color: var(--maincolor);
+}
+.btn-sm{
+    display: inline-block;
+    font-size: 1.3rem;
+    font-weight: bolder;
+    border-radius: var(--radius);
+    background: var(--bg);
+    color: var(--text);
+    padding: .5rem 1rem;
+}
+
+.btn-sm:hover{
+    cursor: pointer;
+    background: var(--hover);
+    color: var(--lightText);
+}
+.admin-main{
+    box-shadow: var(--shadow);
+    border-radius: .5rem;
+    margin: 2rem 12%;
+    padding: 1rem;
+}
+
+table{
+    width: 100%;
+    font-size: 1rem;
+    border-collapse: none;
+    border-spacing: 0 .5rem;
+}
+.admin-main table{
+    text-align: center;
+}
+
+ .admin-main table img{
+    max-width: 5rem;
+    height: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+ }
+tr{
+    background: #d4e3da;
+}
+
+th{
+    background: var(--hover);
+    color: var(--lightText);
+    padding: 1rem .5rem;
+}
+td{
+    padding: .8rem .5rem;
+}
+
+td:first-child, th:first-child{
+    border-top-left-radius: .4rem;
+    border-bottom-left-radius: .4rem;
+}
+td:last-child, th:last-child{
+    border-top-right-radius: .4rem;
+    border-bottom-right-radius: .4rem;
+}
+
+.pieteikums-item, .polise-item, .atlidziba-item{
+    color: var(--lightText);
+    background: var(--maincolor);
+    cursor: pointer;
+    font-size: 1rem;
+    margin: 0 .3rem;
+    padding: .5rem 1rem;
+}
+
+.pieteikums-delete, .polise-delete, .atlidziba-delete{
+    color: var(--lightText);
+    background: #6f0909;
+    cursor: pointer;
+    font-size: 1rem;
+    margin: 0 .3rem;
+    padding: .5rem 1rem;
+}
+.pieteikums-item:hover, .polise-item:hover, .atlidziba-item:hover{
+    background: var(--bg);
+    color: var(--text);
+}
+.pieteikums-delete:hover, .polise-delete:hover, .atlidziba-delete:hover{
+    background: #ff9292;
+    color: var(--text);
+
+}
+
+#polisesTab td{
+    padding: 0 .5rem;
+}
+
+.twoboxes{
+    display: flex;
+    gap: 1rem;
+    margin: 2rem 12% 5rem 12%;
+ }
+ .jaunakie{
+     color: var(--text);
+     background: #e1f5e9;
+     border-radius: var(--radius);
+     width: 100%;
+     text-align: left;
+ }
+ .jaunakie h2{
+     background: var(--bg);
+     color: var(--text);
+     text-align: center;
+     border-radius: var(--radius);
+     font-weight: bolder;
+     font-style: italic;
+     padding: .7rem 0;
+ }
+ .jaunakie table{
+     font-size: 1rem;
+     text-align: center;
+ }
+ .jaunakie .polises td{
+    padding: 0 .5rem;
+ }
+ .jaunakie .bottom, .jaunakie .polises{
+    margin-bottom: 1.5rem;
+ }
+ .admin-footer img{
+    max-width: 7rem;
+ }
+ .admin-footer .container{
+    padding: 0;
+    align-items: center;
+    justify-content: space-between;
+ }
+ .admin-footer{
+    padding: 1.5rem 2%;
+ }
+ .svariga-info{
+    margin-top: 7rem;
+    font-size: 1.2rem;
+    font-weight: bolder;
+    font-style: italic;
+    text-align: center;
+ }
+ 
+ #menu-btn{
+    cursor: pointer;
+    font-size: 1.3rem;
+    padding: 1rem 1.3rem;
+    border-radius: var(--radius);
+    color: var(--maincolor);
+    background: var(--bg2);
+    display: none;
+    margin: .5rem;
+}
+#menu-btn:hover{
+    color: var(--text);
+    background: var(--bg);
+}
+
+
+ @media (max-width: 985px) {
+    #menu-btn {
+        display: block;
+    }
+    .navbar {
+        display: none;
+    }
+
+    .navbar.active {
+        position: absolute;
+        display: flex;
+        flex-direction: column;
+        bottom: 0;
+        right: 0;
+        box-shadow: var(--shadow);
+        background: #f0eded;
+        border-radius: var(--radius);
+        max-width: 20rem;
+        text-align: center;
+    }
+
+    .navigacija{
+        flex-direction: column;
+    }
+
+    nav a {
+        font-size: 1.3rem;
+        padding: .5rem;
+        margin: .5rem;
+        border-radius: var(--radius);
+    }
+
+    #sakums .text{
+      margin: 2rem;
+    }
+    footer .container{
+        gap: 3rem;
+    }
+    header img{
+        width: 8rem;
+    }
+}
+
+@media (max-width: 610px) {
+    .modal .modal-box{
+        margin: 5rem 2rem 0 2rem;
+    }
+    .formElements{
+            display: block;
+           text-align: center;
+        
+    }
+    .modal #polises-info p{
+        padding: 0 .5rem;
+    }
+    #atlidziba{
+        text-align: center;
+    }
+    .modal #polises-info p{
+        display: none;
+     }
+     .modal #polises-info h3{
+         display: none;
+     }
+}
