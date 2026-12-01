@@ -115,9 +115,4 @@ and source code review.
 
 Developed by [Tamillka](https://github.com/Tamillka)
 as part of a university examination project.
-## 🗂️ Tehnoloģijas
 
-- **HTML / CSS / JavaScript** – klienta interfeiss
-- **PHP** – servera puse un darbība ar datubāzi
-- **MySQL** – polisu un pieteikumu glabāšana
-- **PHPMyAdmin** – datubāzes pārvaldība
