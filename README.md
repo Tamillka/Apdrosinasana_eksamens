@@ -32,19 +32,19 @@ and submitted applications.
   from the database
 - Light and dark mode
 - Theme preference stored in Local Storage
-- AJAX-based dynamic content loading
 - Modal application forms
-- Administrator authentication
-- Administrative dashboard with statistics
-- Data visualization using Chart.js
 
 ### 🔐 Administration Panel
 
 - Create new insurance policies
 - Edit existing policy information
 - Delete insurance policies
+- AJAX-based dynamic content loading
 - View submitted insurance applications
 - View submitted compensation claims
+- Administrator authentication
+- Administrative dashboard with statistics
+- Data visualization using Chart.js
 
 ---
 
